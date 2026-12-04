@@ -1,0 +1,298 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+
+main {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px 20px;
+}
+
+.manga-section,
+.quote-section {
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 25px;
+}
+
+.manga-section h2,
+.quote-section h2 {
+    font-family: 'OpenSans';
+    font-size: 26px;
+    font-weight: 700;
+    color: rgba(44, 62, 80, 1);
+    margin: 0;
+}
+
+.manga-form,
+.quote-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.manga-form h3,
+.quote-form h3 {
+    font-family: 'OpenSans';
+    font-size: 17px;
+    font-weight: 600;
+    color: rgba(44, 62, 80, 1);
+    margin: 0 0 8px;
+}
+
+.manga-form input[type="text"],
+.quote-form input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'OpenSans';
+    font-size: 15px;
+    color: rgba(44, 62, 80, 1);
+    background-color: white;
+    border: 2px solid rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.manga-form textarea,
+.quote-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    resize: vertical;
+    font-family: 'OpenSans';
+    font-size: 15px;
+    color: rgba(44, 62, 80, 1);
+    background-color: white;
+    border: 2px solid rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.manga-form input:focus,
+.manga-form textarea:focus,
+.quote-form input:focus,
+.quote-form textarea:focus,
+.quote-form select:focus {
+    outline: none;
+    border-color: rgba(253, 119, 106, 1);
+}
+
+.variants {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.variant {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(125, 125, 207, 0.1);
+    border: 1px solid rgba(125, 125, 207, 0.4);
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.hint {
+    font-family: 'OpenSans';
+    font-size: 12px;
+    color: rgba(44, 62, 80, 0.5);
+    line-height: 1.4;
+    margin: 6px 0 0;
+}
+
+.variant p {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    color: rgba(44, 62, 80, 1);
+    margin: 0;
+}
+
+.variant img {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.variants button {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(125, 125, 207, 1);
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.variants button:hover {
+    background-color: rgba(105, 105, 190, 1);
+}
+
+.alt-name .variants {
+    gap: 4px;
+}
+
+.alt-name .variant {
+    padding: 0;
+    margin: 0;
+}
+
+.variant input[type="text"] {
+    font-family: 'OpenSans';
+    font-size: 15px;
+    color: rgba(44, 62, 80, 1);
+    border: none;
+    border-bottom: solid rgba(44, 62, 80, 0.4) 1px;
+    background: transparent;
+    width: 120px;
+    padding: 2px 4px;
+}
+
+.variant input[type="text"]:focus {
+    outline: none;
+    border-bottom-color: rgba(253, 119, 106, 1);
+}
+
+.genre-add-div,
+.tag-add-div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.genre-add-div select,
+.tag-add-div select {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    color: rgba(44, 62, 80, 1);
+    background-color: white;
+    border: 2px solid rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 4px 10px;
+    cursor: pointer;
+    max-width: 180px;
+}
+
+.genre-add-div select:hover,
+.tag-add-div select:hover {
+    border-color: rgba(253, 119, 106, 1);
+}
+
+.genre-add-div button,
+.tag-add-div button {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(125, 125, 207, 1);
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.genre-add-div button:hover ,
+.tag-add-div button:hover {
+    background-color: rgba(105, 105, 190, 1);
+}
+
+.quote-form select {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'OpenSans';
+    font-size: 15px;
+    color: rgba(44, 62, 80, 1);
+    background-color: white;
+    border: 2px solid rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.image-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px dashed rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+.image-div p {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    color: rgba(44, 62, 80, 0.7);
+    margin: 0;
+}
+
+.image-div .select {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(125, 125, 207, 1);
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+.form-error {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    color: rgba(253, 119, 106, 1);
+    margin: 5px 0 0;
+}
+
+.bottom-part hr {
+    border: none;
+    border-top: 1px solid rgba(44, 62, 80, 0.2);
+    margin: 0 0 15px;
+}
+
+.bottom-part div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 15px;
+}
+
+.bottom-part button {
+    font-family: 'OpenSans';
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(253, 119, 106, 1);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.bottom-part button:hover {
+    background-color: rgba(230, 100, 88, 1);
+}
+
+.bottom-part p {
+    font-family: 'OpenSans';
+    font-size: 13px;
+    color: rgba(44, 62, 80, 0.6);
+    margin: 0;
+}
+
+@media (max-width: 1100px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+}

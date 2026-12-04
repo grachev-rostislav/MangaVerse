@@ -1,0 +1,103 @@
+footer {
+    display: flex;
+    flex-direction: column;
+    height: 345px;
+}
+
+footer>.up-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 100px;
+    background-color: rgba(52, 73, 94, 1);
+    height: 64%;
+    font-size: 20px;
+}
+
+footer>.up-section>div {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    width: 75%;
+    max-width: 1600px;
+}
+
+footer>.up-section>div>.info-div,
+footer>.up-section>div>.reference-div {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+footer>.up-section>div>.reference-div>.email-div {
+    display: flex;
+    column-gap: 7px;
+}
+footer>.up-section>div>.reference-div>.email-div a:hover{
+    opacity: 70%;
+}
+footer>.bottom-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(44, 62, 80, 1);
+    height: 36%;
+    font-size: 23px;
+}
+
+footer>.bottom-section>div {
+    display: flex;
+    align-items: center;
+    width: 75%;
+    max-width: 1600px;
+    column-gap: 8%;
+}
+
+footer p,
+footer h3,
+footer a {
+    color: white;
+}
+
+.image-logo-footer {
+    background-image: url(../../img/LogoLigthMangaVerse.svg);
+    background-size: 100% 100%;
+    width: 260px;
+    height: 60px;
+    margin-bottom: 22px;
+    border: none;
+}
+
+@media(max-width:1400px) {
+    footer .up-section {
+        font-size: 16px;
+    }
+
+    footer .bottom-section {
+        font-size: 20px;
+    }
+}
+
+@media(max-width:1024px) {
+    footer .bottom-section {
+        font-size: 16px;
+    }
+}
+
+@media(max-width:425px) {
+    footer>.bottom-section>div {
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+    }
+
+    .up-section p,
+    .up-section a {
+        font-size: 14px;
+    }
+
+    .up-section h3 {
+        font-size: 16px;
+    }
+}

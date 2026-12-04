@@ -1,0 +1,187 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+@import url('parts/quote-cards.css');
+@import url('parts/manga-cards.css');
+
+.quote-section,
+.manga-section {
+    background-color: white;
+    height: 640px;
+    width: 1400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 30px;
+    row-gap: 30px;
+    border-radius: 49px;
+}
+
+.quote-section h2,
+.manga-section h2 {
+    font-size: 36px;
+}
+
+.manga-section>div,
+.quote-section>div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.left-arrow-div-image,
+.right-arrow-div-image {
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 25px;
+    height: 68px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.manga-section .left-arrow-div-image {
+    background-image: url(../img/main/RightVioletArrow.svg);
+    transform: rotate(180deg);
+    margin-right: 20px;
+}
+
+.manga-section .right-arrow-div-image {
+    background-image: url(../img/main/RightVioletArrow.svg);
+    margin-left: 20px;
+}
+
+.quote-section .left-arrow-div-image {
+    background-image: url(../img/main/RightOrangeArrow.svg);
+    transform: rotate(180deg);
+    margin-right: 20px;
+}
+
+.quote-section .right-arrow-div-image {
+    background-image: url(../img/main/RightOrangeArrow.svg);
+    margin-left: 20px;
+}
+
+.manga-section .left-arrow-div-image:hover,
+.manga-section .right-arrow-div-image:hover,
+.quote-section .left-arrow-div-image:hover,
+.quote-section .right-arrow-div-image:hover {
+    opacity: 80%;
+}
+
+.quote-section .quote-cards,
+.manga-section .manga-cards {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+}
+
+.manga-card .card-front .image-part {
+    background-color: rgba(224, 224, 224, 0.5);
+}
+
+.empty-section-text {
+    font-family: 'OpenSans';
+    font-size: 16px;
+    color: rgba(44, 62, 80, 0.7);
+}
+
+@media(max-width:1400px) {
+
+    .quote-section,
+    .manga-section {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .manga-section .manga-cards,
+    .quote-section .quote-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:1150px) {
+
+    .manga-section,
+    .quote-section {
+        height: 500px;
+    }
+}
+
+@media(max-width:800px) {
+
+    .manga-section .manga-cards,
+    .quote-section .quote-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quote-section h2,
+    .manga-section h2 {
+        font-size: 32px;
+    }
+
+    .manga-section .left-arrow-div-image,
+    .quote-section .left-arrow-div-image {
+        margin-right: 10px;
+    }
+
+    .manga-section .right-arrow-div-image,
+    .quote-section .right-arrow-div-image {
+        margin-left: 10px;
+    }
+}
+
+@media(max-width:540px) {
+
+    .left-arrow-div-image,
+    .right-arrow-div-image {
+        display: none;
+    }
+
+    .quote-section h2,
+    .manga-section h2 {
+        width: fit-content;
+        font-size: 28px;
+    }
+
+    /* Разобраться потом */
+    .manga-section .manga-cards,
+    .quote-section .quote-cards {
+        display: block;
+        column-gap: 25px;
+        column-count: 4;
+    }
+
+    .quote-card,
+    .manga-card {
+        display: flex;
+        margin-bottom: 25px;
+        scroll-snap-align: start;
+    }
+
+    .manga-section>div,
+    .quote-section>div {
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        justify-content: flex-start;
+        padding-left: 25px;
+        padding-right: 25px;
+        scroll-padding-left: 60px;
+        scroll-padding-right: 60px;
+    }
+
+    .manga-card .card-front .content-part .bottom-content-div .add-in-catalog-div .catalogs {
+        top: -560%;
+    }
+
+    .quote-card .bottom-part .add-in-catalog-div .catalogs {
+        top: -460%;
+    }
+}

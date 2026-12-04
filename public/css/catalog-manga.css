@@ -1,0 +1,198 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+@import url('parts/manga-cards.css');
+
+/* ===== СТРАНИЦА КАТАЛОГА МАНГИ ===== */
+
+main {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+
+main .manga-section {
+    background-color: white;
+    width: min(1400px, calc(100% - 60px));
+    margin: 40px auto 60px;
+    border-radius: 49px;
+    padding: 40px 0 50px;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.catalog-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px 0 40px;
+    margin-bottom: 30px;
+}
+
+.catalog-head h2 {
+    margin: 0;
+    font-size: 36px;
+    color: rgba(44, 62, 80, 1);
+}
+
+.search-form {
+    position: relative;
+    width: 440px;
+    margin: 0;
+}
+
+.search-form .search-field {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid rgba(44, 62, 80, 0.25);
+    border-radius: 24px;
+    padding: 3px 5px 3px 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search-form .search-field:focus-within {
+    border-color: rgba(253, 119, 106, 1);
+    box-shadow: 0 3px 10px rgba(253, 119, 106, 0.12);
+}
+
+.search-form .search-icon {
+    width: 17px;
+    height: 17px;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    opacity: 0.55;
+    flex-shrink: 0;
+    margin-right: 10px;
+    pointer-events: none;
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    height: 36px;
+    font-size: 15px;
+    font-family: 'OpenSans';
+    color: rgba(44, 62, 80, 1);
+    border: none;
+    background: none;
+    outline: none;
+    min-width: 0;
+}
+
+.search-form input[type="text"]::placeholder {
+    color: rgba(44, 62, 80, 0.4);
+}
+
+.search-form .search-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    font-size: 26px;
+    line-height: 1;
+    color: rgba(44, 62, 80, 0.6);
+    text-decoration: none;
+    border-radius: 50%;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.search-form .search-clear:hover {
+    color: rgba(255, 89, 89, 1);
+    background-color: rgba(255, 89, 89, 0.08);
+}
+
+.search-form button[type="submit"] {
+    height: 36px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'OpenSans';
+    color: white;
+    background-color: rgba(125, 125, 207, 0.85);
+    border: none;
+    border-radius: 20px;
+    padding: 0 22px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.search-form button[type="submit"]:hover {
+    background-color: rgba(125, 125, 207, 1);
+}
+
+.search-form .search-result-info {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    font-family: 'OpenSans';
+    font-size: 13px;
+    color: rgba(44, 62, 80, 0.7);
+    text-align: left;
+    margin: 0;
+}
+
+.manga-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: min(1400px, calc(100% - 80px));
+    margin: 0 auto;
+}
+
+.empty-section-text {
+    font-family: 'OpenSans';
+    font-size: 16px;
+    color: rgba(44, 62, 80, 0.7);
+    text-align: center;
+    padding: 30px 0;
+    width: 100%;
+}
+
+@media(max-width:1400px) {
+    .manga-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:1150px) {
+    .catalog-head {
+        padding: 0 30px 0 20px;
+    }
+
+    .manga-cards {
+        gap: 20px;
+    }
+}
+
+@media(max-width:800px) {
+    .catalog-head {
+        flex-direction: column;
+        align-items: stretch;
+        row-gap: 15px;
+        padding: 0 20px;
+    }
+
+    .catalog-head h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .manga-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:540px) {
+    .manga-cards {
+        grid-template-columns: 1fr;
+        width: calc(100% - 30px);
+    }
+}

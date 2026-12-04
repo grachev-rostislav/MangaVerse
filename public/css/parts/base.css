@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(242, 242, 243, 1);
+    row-gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 30px;
+    flex: 1;
+}
+
+p {
+    margin: 0;
+    color: rgba(44, 62, 80, 1);
+    font-family: 'OpenSans';
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Lora';
+    color: rgba(44, 62, 80, 1);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: 'OpenSans';
+}

@@ -1,0 +1,170 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+
+main {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+main .taxonomies-section {
+    background-color: white;
+    width: min(1400px, calc(100% - 60px));
+    margin: 40px auto 60px;
+    border-radius: 49px;
+    padding: 40px 40px 50px;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.taxonomies-head h2 {
+    margin: 0 0 30px;
+    font-size: 36px;
+    color: rgba(44, 62, 80, 1);
+}
+
+.panels {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.panel h3 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    color: rgba(44, 62, 80, 1);
+}
+
+.add-form {
+    display: flex;
+    column-gap: 10px;
+}
+
+.add-form input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    font-size: 15px;
+    font-family: 'OpenSans';
+    color: rgba(44, 62, 80, 1);
+    background: white;
+    border: 2px solid rgba(44, 62, 80, 0.25);
+    border-radius: 24px;
+    padding: 0 14px;
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.add-form input[type="text"]:focus {
+    border-color: rgba(125, 125, 207, 1);
+    box-shadow: 0 3px 10px rgba(125, 125, 207, 0.12);
+}
+
+.add-form input[type="text"]::placeholder {
+    color: rgba(44, 62, 80, 0.4);
+}
+
+.add-form button[type="submit"] {
+    height: 42px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'OpenSans';
+    color: white;
+    background-color: rgba(125, 125, 207, 0.85);
+    border: none;
+    border-radius: 20px;
+    padding: 0 22px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.add-form button[type="submit"]:hover {
+    background-color: rgba(125, 125, 207, 1);
+}
+
+
+.chips {
+    list-style: none;
+    margin: 30px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+.chip {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+    background-color: rgba(125, 125, 207, 1);
+    border-radius: 7px;
+    padding: 4px 8px 4px 10px;
+    max-width: 100%;
+}
+
+.chip p {
+    color: white;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chip form {
+    margin: 0;
+}
+
+.chip button {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    line-height: 1;
+    color: white;
+    background: none;
+    border: none;
+    padding: 0 2px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.chip button:hover {
+    opacity: 0.7;
+}
+
+.form-error {
+    font-family: 'OpenSans';
+    font-size: 13px;
+    color: rgba(253, 119, 106, 1);
+    margin: 8px 0 0;
+}
+
+.empty-chips {
+    font-family: 'OpenSans';
+    font-size: 16px;
+    color: rgba(44, 62, 80, 0.7);
+}
+
+@media(max-width:900px) {
+    .panels {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media(max-width:540px) {
+    .taxonomies-head h2 {
+        font-size: 28px;
+    }
+
+    .add-form {
+        flex-direction: column;
+        row-gap: 10px;
+    }
+
+    .add-form button[type="submit"] {
+        width: 100%;
+    }
+}

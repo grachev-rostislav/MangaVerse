@@ -1,0 +1,87 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+@import url('parts/quote-cards.css');
+@import url('parts/account.css');
+
+main .account-switch-div p:last-child {
+    border-bottom: solid 3px rgba(253, 119, 106, 1);
+}
+
+main .account-switch-div .account-switch div {
+    right: -3px;
+}
+
+.quote-section {
+    background-color: white;
+    height: 100%;
+    width: 1400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+    border-radius: 49px;
+    padding-bottom: 30px;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.quote-section h2 {
+    font-size: 36px;
+}
+
+.quote-section>div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.quote-section .quote-cards {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 25px;
+}
+
+.catalogs {
+    all: unset !important;
+    display: none !important;
+}
+
+.quote-card .bottom-part .add-in-catalog-div {
+    background-image: url(../img/main/DeleteFromCatalog.svg);
+    width: 26px;
+    height: 30px;
+}
+
+.quote-card .bottom-part form .add-in-catalog-div {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 0;
+    font-size: 0;
+}
+
+@media(max-width:1400px) {
+    .quote-section {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .quote-section .quote-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:800px) {
+    .quote-section .quote-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .quote-section .quote-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

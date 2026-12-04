@@ -1,0 +1,209 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+
+.users-section {
+    background-color: white;
+    width: 1400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 30px 40px;
+    row-gap: 30px;
+    border-radius: 49px;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.users-section h2 {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #2C3E50;
+    margin: 0;
+}
+
+.users-section .users-list {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    row-gap: 12px;
+}
+
+.users-section .user-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    padding: 12px 20px;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.users-section .user-row:hover {
+    background-color: rgba(125, 125, 207, 0.12);
+}
+
+/* Аватар в строке */
+.users-section .user-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #F9F9F9;
+    flex-shrink: 0;
+}
+
+.users-section .user-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Ник */
+.users-section .user-name {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(44, 62, 80, 1);
+    margin: 0;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.users-section .user-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.users-section .user-role {
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-family: 'OpenSans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+.users-section .user-role.role-admin {
+    background-color: rgba(253, 119, 106, 1);
+}
+
+.users-section .user-role.role-moderator {
+    background-color: rgba(125, 125, 207, 1);
+}
+
+.users-section .user-role.role-user {
+    background-color: rgba(160, 160, 160, 1);
+}
+
+.users-section .role-button-form {
+    position: absolute;
+    left: calc(100% + 24px);
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.users-section .role-button {
+    display: block;
+    font-family: 'OpenSans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(44, 62, 80, 1);
+    width: 180px;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.users-section .role-button:hover {
+    opacity: 85%;
+}
+
+.users-section .empty-list {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 20px;
+    color: rgba(44, 62, 80, 0.5);
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+@media(max-width:1400px) {
+    .users-section {
+        width: 100%;
+        border-radius: 0;
+    }
+}
+
+@media(max-width:1000px) {
+    .users-section .role-button-form {
+        position: static;
+        transform: none;
+        flex-shrink: 0;
+    }
+
+    .users-section .user-actions {
+        width: auto;
+        column-gap: 8px;
+    }
+}
+
+@media(max-width:800px) {
+    .users-section h2 {
+        font-size: 32px;
+    }
+
+    .users-section .users-list {
+        width: 100%;
+    }
+}
+
+@media(max-width:600px) {
+    .users-section {
+        padding: 20px 15px;
+    }
+
+    .users-section h2 {
+        font-size: 23px;
+    }
+
+    .users-section .user-row {
+        padding: 10px 12px;
+        column-gap: 12px;
+    }
+
+    .users-section .user-avatar {
+        width: 45px;
+        height: 45px;
+    }
+
+    .users-section .user-name {
+        font-size: 16px;
+    }
+
+    .users-section .user-role {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+    .users-section .role-button {
+        width: 130px;
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .users-section .empty-list {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,106 @@
+@import url('parts/fonts.css');
+@import url('parts/base.css');
+
+main {
+    height: 100vh;
+    row-gap: 60px;
+}
+
+.up-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 10px;
+}
+
+.up-div p:first-child {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 120px;
+    font-weight: 600;
+    color: rgba(125, 125, 207, 1);
+    margin: 0;
+    line-height: 1;
+}
+
+.up-div p:last-child {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: rgba(44, 62, 80, 1);
+    margin: 0;
+}
+
+main>p {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 24px;
+    color: rgba(44, 62, 80, 0.7);
+    text-align: center;
+    margin: 0;
+}
+
+.down-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 20px;
+}
+
+.down-div p {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 24px;
+    color: rgba(44, 62, 80, 1);
+    margin: 0;
+}
+
+.down-div a {
+    font-family: 'OpenSans', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(125, 125, 207, 1);
+    padding: 12px 40px;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.down-div a:hover {
+    opacity: 85%;
+}
+
+@media(max-width:800px) {
+    .up-div p:first-child {
+        font-size: 90px;
+    }
+
+    .up-div p:last-child,
+    main>p,
+    .down-div p {
+        font-size: 24px;
+    }
+
+    main {
+        row-gap: 40px;
+    }
+}
+
+@media(max-width:600px) {
+    .up-div p:first-child {
+        font-size: 72px;
+    }
+
+    .up-div p:last-child {
+        font-size: 22px;
+    }
+
+    main>p,
+    .down-div p {
+        font-size: 18px;
+    }
+
+    .down-div a {
+        font-size: 16px;
+        padding: 10px 30px;
+    }
+}

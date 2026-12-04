@@ -1,0 +1,484 @@
+@import url('parts/fonts.css');
+@import url('parts/header.css');
+@import url('parts/footer.css');
+@import url('parts/base.css');
+@import url('parts/quote-cards.css');
+@import url('parts/manga-cards.css');
+
+.left-arrow-div-image,
+.right-arrow-div-image {
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 25px;
+    height: 68px;
+    flex-shrink: 0;
+    transition: opacity 0.2s ease;
+}
+
+.manga-section .left-arrow-div-image a,
+.manga-section .right-arrow-div-image a,
+.quote-section .left-arrow-div-image a,
+.quote-section .right-arrow-div-image a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.manga-section .left-arrow-div-image:not(:has(a)),
+.manga-section .right-arrow-div-image:not(:has(a)),
+.quote-section .left-arrow-div-image:not(:has(a)),
+.quote-section .right-arrow-div-image:not(:has(a)) {
+    visibility: hidden;
+}
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 10px;
+    margin-bottom: -10px;
+}
+
+.heading>h2 {
+    font-family: 'OpenSans';
+    font-size: 36px;
+    font-weight: 700;
+    color: rgba(44, 62, 80, 1);
+    text-align: center;
+    margin: 0;
+}
+
+.heading>h3 {
+    font-family: 'OpenSans';
+    color: rgba(44, 62, 80, 0.7);
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.accept>img {
+    width: 34px;
+    height: 34px;
+}
+
+.reject>img {
+    width: 45px;
+    height: 45px;
+}
+
+.manga-section,
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 12px;
+    background-color: white;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.25);
+    width: 1080px;
+    height: 390px;
+    border-radius: 50px;
+}
+
+.manga-section>div:first-child,
+.quote-section>div:first-child {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    column-gap: 15px;
+}
+
+.approve-dates-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-content: center;
+    align-self: center;
+    width: 995px;
+}
+
+.approve-dates-row .approve-date {
+    font-family: 'OpenSans';
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(44, 62, 80, 0.7);
+    text-align: center;
+    margin: 0;
+}
+
+.manga-section>div:last-child,
+.quote-section>div:last-child {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-content: center;
+    align-self: center;
+    width: 995px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.manga-section>div:last-child>.approve-div,
+.quote-section>div:last-child>.approve-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: 25px;
+}
+
+.manga-section .approve-div button,
+.quote-section .approve-div button {
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-size: 0;
+    border-radius: 10px;
+    transition: background-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.manga-section>div:last-child .approve-div .accept,
+.quote-section>div:last-child .approve-div .accept {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 145px;
+    height: 60px;
+    background-color: rgba(76, 175, 130, 0.85);
+    border-radius: 10px;
+    justify-self: center;
+}
+
+.manga-section>div:last-child .approve-div .reject,
+.quote-section>div:last-child .approve-div .reject {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 145px;
+    height: 60px;
+    background-color: rgba(253, 119, 106, 0.85);
+    border-radius: 10px;
+    justify-self: center;
+}
+
+.manga-section>div:last-child .approve-div .accept:hover,
+.quote-section>div:last-child .approve-div .accept:hover {
+    background-color: rgba(60, 158, 111, 1);
+    box-shadow: 0 4px 10px rgba(76, 175, 130, 0.4);
+}
+
+.manga-section>div:last-child .approve-div .reject:hover,
+.quote-section>div:last-child .approve-div .reject:hover {
+    background-color: rgba(230, 100, 88, 1);
+    box-shadow: 0 4px 10px rgba(253, 119, 106, 0.4);
+}
+
+.manga-section .approve-div button:active,
+.quote-section .approve-div button:active {
+    transform: scale(0.96);
+}
+
+.manga-section .approve-div button:focus-visible,
+.quote-section .approve-div button:focus-visible {
+    outline: 3px solid rgba(125, 125, 207, 0.6);
+    outline-offset: 2px;
+}
+
+.manga-section .left-arrow-div-image {
+    background-image: url(../img/main/RightVioletArrow.svg);
+    transform: rotate(180deg);
+}
+
+.manga-section .right-arrow-div-image {
+    background-image: url(../img/main/RightVioletArrow.svg);
+}
+
+.quote-section .left-arrow-div-image {
+    background-image: url(../img/main/RightOrangeArrow.svg);
+    transform: rotate(180deg);
+}
+
+.quote-section .right-arrow-div-image {
+    background-image: url(../img/main/RightOrangeArrow.svg);
+}
+
+.manga-section .left-arrow-div-image:hover,
+.manga-section .right-arrow-div-image:hover,
+.quote-section .left-arrow-div-image:hover,
+.quote-section .right-arrow-div-image:hover {
+    opacity: 80%;
+}
+
+.quote-section .quote-cards,
+.manga-section .manga-cards {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.manga-card .card-front .content-part .bottom-content-div .add-in-catalog-div {
+    display: none;
+}
+
+.quote-card .bottom-part .add-in-catalog-div {
+    display: none;
+}
+
+.empty-list {
+    font-family: 'OpenSans';
+    font-size: 16px;
+    color: rgba(44, 62, 80, 0.6);
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.reject-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(44, 62, 80, 0.5);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 102;
+}
+
+.reject-modal[hidden] {
+    display: none;
+}
+
+.reject-modal-content {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    width: 400px;
+    box-shadow: 0 12px 32px rgba(44, 62, 80, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    animation: modalIn 0.2s ease;
+}
+
+@keyframes modalIn {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.reject-modal-content h3 {
+    font-family: 'OpenSans';
+    color: rgba(44, 62, 80, 1);
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.reject-modal-content textarea {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    color: rgba(44, 62, 80, 1);
+    border: 2px solid rgba(44, 62, 80, 0.4);
+    border-radius: 8px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    width: 100%;
+    resize: vertical;
+    transition: border-color 0.15s ease;
+}
+
+.reject-modal-content textarea:focus {
+    border-color: rgba(253, 119, 106, 1);
+    outline: none;
+}
+
+.reject-modal-content .form-error {
+    font-family: 'OpenSans';
+    color: rgba(253, 119, 106, 1);
+    font-size: 14px;
+    margin: 0;
+}
+
+.reject-modal-content > div {
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 10px;
+}
+
+.reject-modal-content button {
+    font-family: 'OpenSans';
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+#rejectCancel { background-color: rgba(44, 62, 80, 0.5); }
+#rejectCancel:hover { background-color: rgba(44, 62, 80, 0.7); }
+#rejectConfirm { background-color: rgba(253, 119, 106, 0.9); }
+#rejectConfirm:hover { background-color: rgba(230, 100, 88, 1); }
+
+@media(max-width:1150px) {
+
+    .manga-section,
+    .quote-section {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .manga-section>div:first-child,
+    .quote-section>div:first-child {
+        width: 769px;
+    }
+
+    .manga-section>div:last-child,
+    .quote-section>div:last-child {
+        width: 719px;
+    }
+
+    .approve-dates-row {
+        width: 719px;
+    }
+
+    .manga-section>div:last-child .approve-div .accept,
+    .quote-section>div:last-child .approve-div .accept {
+        width: 102.5px;
+        height: 42.5px;
+    }
+
+    .manga-section>div:last-child .approve-div .reject,
+    .quote-section>div:last-child .approve-div .reject {
+        width: 102.5px;
+        height: 42.5px;
+    }
+
+    .accept>img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .reject>img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .manga-section>div:last-child>.approve-div,
+    .quote-section>div:last-child>.approve-div {
+        column-gap: 18px;
+    }
+
+    .heading>h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media(max-width:850px) {
+
+    .quote-section .quote-cards,
+    .manga-section .manga-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quote-section .quote-cards .quote-card:nth-child(3),
+    .manga-section .manga-cards .manga-card:nth-child(3) {
+        display: none;
+    }
+
+    .manga-section>div:last-child>.approve-div:nth-child(3),
+    .quote-section>div:last-child>.approve-div:nth-child(3) {
+        display: none;
+    }
+
+    .approve-dates-row .approve-date:nth-child(3) {
+        display: none;
+    }
+
+    .manga-section>div:last-child,
+    .quote-section>div:last-child {
+        grid-template-columns: repeat(2, 1fr);
+        width: 471px;
+    }
+
+    .approve-dates-row {
+        grid-template-columns: repeat(2, 1fr);
+        width: 471px;
+    }
+
+    .manga-section>div:first-child,
+    .quote-section>div:first-child {
+        width: 521px;
+    }
+
+}
+
+@media(max-width:800px) {
+
+    .heading>h2 {
+        font-size: 32px;
+    }
+
+    .heading>h3 {
+        color: rgba(44, 62, 80, 0.7);
+        font-size: 26px;
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .quote-section .quote-cards,
+    .manga-section .manga-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .quote-section .quote-cards .quote-card:nth-child(3),
+    .manga-section .manga-cards .manga-card:nth-child(3),
+    .quote-section .quote-cards .quote-card:nth-child(2),
+    .manga-section .manga-cards .manga-card:nth-child(2) {
+        display: none;
+    }
+
+    .manga-section>div:last-child>.approve-div:nth-child(2),
+    .quote-section>div:last-child>.approve-div:nth-child(2) {
+        display: none;
+    }
+
+    .approve-dates-row .approve-date:nth-child(3),
+    .approve-dates-row .approve-date:nth-child(2) {
+        display: none;
+    }
+
+    .manga-section>div:last-child,
+    .quote-section>div:last-child {
+        grid-template-columns: repeat(1, 1fr);
+        width: 223px;
+    }
+
+    .approve-dates-row {
+        grid-template-columns: repeat(1, 1fr);
+        width: 223px;
+    }
+
+    .approve-dates-row .approve-date {
+        font-size: 11px;
+    }
+
+    .manga-section>div:first-child,
+    .quote-section>div:first-child {
+        width: 273px;
+    }
+
+    .heading>h2 {
+        font-size: 26px;
+    }
+
+    .heading>h3 {
+        color: rgba(44, 62, 80, 0.7);
+        font-size: 22px;
+    }
+
+}
