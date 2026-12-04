@@ -1,5 +1,3 @@
 *
 !.gitignore
 !mangaimages/
-mangaimages/*
-!mangaimages/.gitignore
